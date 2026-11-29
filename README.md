@@ -91,3 +91,7 @@ I design spaces by profession and build software on the side purely for my own u
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EgeGurkan&theme=github_dark" alt="Top Languages" />
   </p>
 </div>
+
+---
+
+<sub>All repositories on this profile are personal, non-commercial hobby projects developed in my own time with my own resources. They are not affiliated with, sponsored by or endorsed by any employer, client, company or public institution, and they do not contain any confidential or proprietary information of any third party. Names of third-party products, companies and places are used only for identification. All software is provided "as is", without warranty of any kind; see each repository's license and disclaimer.</sub>
