@@ -40,6 +40,20 @@ I design spaces by profession and build software on the side purely for my own u
   </tr>
   <tr>
     <td valign="top" width="420">
+      <img src="./Active.svg" width="400" height="22" /><br/><br/>
+      <strong><a href="https://github.com/EgeGurkan/ByteNotes">ByteNotes</a></strong><br/>
+      Privacy-first note-taking workspace for web, Windows and Android.<br/><br/>
+      <code>HTML</code>
+    </td>
+    <td valign="top" width="420">
+      <img src="./Active.svg" width="400" height="22" /><br/><br/>
+      <strong><a href="https://github.com/EgeGurkan/ProjectManagement">Project Management</a></strong><br/>
+      Interactive 3D floor and task tracker on a floating island diorama.<br/><br/>
+      <code>HTML</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="420">
       <img src="./Done.svg" width="400" height="22" /><br/><br/>
       <strong><a href="https://github.com/EgeGurkan/ByteGames">ByteGames</a></strong><br/>
       All in one arcade mini games hub.<br/><br/>
