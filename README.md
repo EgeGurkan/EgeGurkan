@@ -47,9 +47,9 @@ I design spaces by profession and build software on the side purely for my own u
     </td>
     <td valign="top" width="420">
       <img src="./Active.svg" width="400" height="22" /><br/><br/>
-      <strong><a href="https://github.com/EgeGurkan/ProjectManagement">Project Management</a></strong><br/>
-      Interactive 3D floor and task tracker on a floating island diorama.<br/><br/>
-      <code>HTML</code>
+      <strong><a href="https://github.com/EgeGurkan/ByteConnect">ByteConnect</a></strong><br/>
+      Remote control, file transfer, messages and virtual LAN rooms for Windows and Android. No account, no server of your own.<br/><br/>
+      <code>Rust</code>
     </td>
   </tr>
   <tr>
